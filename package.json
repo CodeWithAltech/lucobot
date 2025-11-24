@@ -1,0 +1,31 @@
+{
+  "name": "luco",
+  "version": "1.0.0",
+  "description": "Luco & Cascade WhatsApp Bot",
+  "main": "luco.js",
+  "scripts": {
+    "start": "node luco.js"
+
+  },
+  "author": "Luco & Cascade",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@whiskeysockets/baileys": "^7.0.0-rc.9",
+    "axios": "^1.10.0",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^17.0.0",
+    "express": "^4.18.2",
+    "file-type": "^18.2.0",
+    "form-data": "^4.0.0",
+    "gtts": "^0.2.1",
+    "jsqr": "^1.4.0",
+    "mongoose": "^9.0.0",
+    "pdfkit": "^0.17.2",
+    "pg": "^8.16.3",
+    "pino": "^8.1.0",
+    "qrcode": "^1.5.3",
+    "stream-buffers": "^3.0.2",
+    "ytdl-core": "^4.11.5"
+  }
+}

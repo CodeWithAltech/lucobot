@@ -1,0 +1,24 @@
+{
+  "256708215305@s.whatsapp.net": {
+    "phoneNumber": "256708215305@s.whatsapp.net",
+    "surveyState": "COMPLETED",
+    "currentQuestionIndex": 0,
+    "responses": [
+      {
+        "question": "Hey Albert! If you could have any superpower related to food, what would it be and why?",
+        "answer": "Foody"
+      },
+      {
+        "question": "Okay, Albert, since you're a \"Foody\" superpower kind of guy, what's the most outrageous food combination you secretly love?",
+        "answer": "Matoke and beans"
+      },
+      {
+        "question": "Intriguing! Matoke and beans... On a scale of 1 to 5, with 1 being \"never again\" and 5 being \"a weekly staple,\" how often do you indulge in this culinary adventure?",
+        "answer": "5"
+      }
+    ],
+    "lastInteraction": "2025-11-23T21:55:11.315Z",
+    "lastQuestion": null,
+    "name": "Albert"
+  }
+}
